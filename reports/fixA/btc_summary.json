@@ -1,0 +1,42 @@
+{
+ "before_noslip": {
+  "trades": 305,
+  "net": 125.63,
+  "end_balance": 639.07,
+  "max_dd_pct": 7.16,
+  "pf": 1.37,
+  "win_pct": 61.6,
+  "loss_locked": 46,
+  "loss_locked_net": -17.51
+ },
+ "before_slip": {
+  "trades": 305,
+  "net": 119.09,
+  "end_balance": 632.53,
+  "max_dd_pct": 7.38,
+  "pf": 1.35,
+  "win_pct": 62.0,
+  "loss_locked": 49,
+  "loss_locked_net": -18.2
+ },
+ "after_noslip": {
+  "trades": 299,
+  "net": 164.93,
+  "end_balance": 678.37,
+  "max_dd_pct": 6.59,
+  "pf": 1.433,
+  "win_pct": 74.2,
+  "loss_locked": 0,
+  "loss_locked_net": 0.0
+ },
+ "after_slip": {
+  "trades": 299,
+  "net": 153.7,
+  "end_balance": 667.14,
+  "max_dd_pct": 6.8,
+  "pf": 1.396,
+  "win_pct": 74.2,
+  "loss_locked": 0,
+  "loss_locked_net": 0.0
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "before_noslip": {
+  "trades": 750,
+  "net": 11522.52,
+  "end_balance": 12035.96,
+  "max_dd_pct": 39.3,
+  "pf": 1.257,
+  "win_pct": 67.5,
+  "loss_locked": 41,
+  "loss_locked_net": -2669.18,
+  "s2": {
+   "trades": 223,
+   "net": 7949.59
+  }
+ },
+ "before_slip": {
+  "trades": 737,
+  "net": -534.39,
+  "end_balance": -20.95,
+  "max_dd_pct": 103.07,
+  "pf": 0.822,
+  "win_pct": 61.1,
+  "loss_locked": 37,
+  "loss_locked_net": -90.11,
+  "s2": {
+   "trades": 223,
+   "net": -405.73
+  }
+ },
+ "after_noslip": {
+  "trades": 750,
+  "net": 14773.9,
+  "end_balance": 15287.34,
+  "max_dd_pct": 45.7,
+  "pf": 1.226,
+  "win_pct": 69.7,
+  "loss_locked": 0,
+  "loss_locked_net": 0.0,
+  "s2": {
+   "trades": 223,
+   "net": 10378.56
+  }
+ },
+ "after_slip": {
+  "trades": 736,
+  "net": -530.08,
+  "end_balance": -16.64,
+  "max_dd_pct": 102.57,
+  "pf": 0.83,
+  "win_pct": 63.7,
+  "loss_locked": 0,
+  "loss_locked_net": 0.0,
+  "s2": {
+   "trades": 223,
+   "net": -413.26
+  }
+ }
+}
