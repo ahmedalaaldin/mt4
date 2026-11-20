@@ -1,5 +1,0 @@
-run,trades,net_usd,max_dd,pf,loss_locked_trades,loss_locked_net_usd
-"before fix, no slippage",750,"11,522.52",39.3 %,1.257,41,"-2,669.18"
-"before fix, live slippage",737,-534.39,103.1 %,0.822,37,-90.11
-"after fix, no slippage",750,"14,773.90",45.7 %,1.226,0,0.00
-"after fix, live slippage",736,-530.08,102.6 %,0.83,0,0.00
